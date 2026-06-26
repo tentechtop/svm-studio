@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "syscalls": [
+    { "id": 1, "name": "log", "aliases": ["sol_log"] },
+    { "id": 2, "name": "sha256", "aliases": ["sol_sha256"] },
+    { "id": 3, "name": "set_return_data", "aliases": ["sol_set_return_data"] },
+    { "id": 4, "name": "get_return_data", "aliases": ["sol_get_return_data"] },
+    { "id": 5, "name": "get_clock", "aliases": ["sol_get_clock"] },
+    { "id": 6, "name": "get_rent", "aliases": ["sol_get_rent"] },
+    { "id": 7, "name": "create_program_address", "aliases": ["sol_create_program_address"] },
+    { "id": 8, "name": "invoke", "aliases": ["sol_invoke"] },
+    { "id": 9, "name": "invoke_signed", "aliases": ["sol_invoke_signed"] },
+    { "id": 10, "name": "verify_schnorr", "aliases": ["zk_verify_schnorr"] },
+    { "id": 11, "name": "get_account_data", "aliases": ["sol_get_account_data"] },
+    { "id": 12, "name": "set_account_data", "aliases": ["sol_set_account_data"] },
+    { "id": 10001, "name": "privacy_execute", "aliases": ["sol_privacy_execute"] },
+    { "id": 10002, "name": "stake_pool_execute", "aliases": ["sol_stake_pool_execute"] },
+    { "id": 10003, "name": "asset_execute", "aliases": ["sol_asset_execute"] }
+  ]
+}
+

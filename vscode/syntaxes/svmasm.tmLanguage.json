@@ -1,0 +1,56 @@
+{
+  "scopeName": "source.svmasm",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#labels" },
+    { "include": "#data" },
+    { "include": "#opcodes" },
+    { "include": "#registers" },
+    { "include": "#numbers" },
+    { "include": "#syscalls" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.number-sign.svmasm", "match": "#.*$" }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        { "name": "string.quoted.double.svmasm", "begin": "\"", "end": "\"", "patterns": [{ "name": "constant.character.escape.svmasm", "match": "\\\\." }] }
+      ]
+    },
+    "labels": {
+      "patterns": [
+        { "name": "entity.name.label.svmasm", "match": "^\\s*[A-Za-z_][A-Za-z0-9_]*:" }
+      ]
+    },
+    "data": {
+      "patterns": [
+        { "name": "storage.type.data.svmasm", "match": "\\bdata\\b" }
+      ]
+    },
+    "opcodes": {
+      "patterns": [
+        { "name": "keyword.instruction.svmasm", "match": "\\b(exit|mov|add|sub|mul|div|load|store|jmp|jz|jnz|syscall)\\b" }
+      ]
+    },
+    "registers": {
+      "patterns": [
+        { "name": "variable.other.register.svmasm", "match": "\\br(?:[0-9]|10)\\b" }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        { "name": "constant.numeric.svmasm", "match": "\\b(?:0x[0-9A-Fa-f]+|[0-9]+)\\b" }
+      ]
+    },
+    "syscalls": {
+      "patterns": [
+        { "name": "support.function.syscall.svmasm", "match": "\\b(log|sol_log|sha256|sol_sha256|set_return_data|sol_set_return_data|get_return_data|sol_get_return_data|get_clock|sol_get_clock|get_rent|sol_get_rent|get_account_data|sol_get_account_data|set_account_data|sol_set_account_data|privacy_execute|sol_privacy_execute|stake_pool_execute|sol_stake_pool_execute|asset_execute|sol_asset_execute)\\b" }
+      ]
+    }
+  }
+}
+

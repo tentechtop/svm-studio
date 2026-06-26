@@ -1,0 +1,9 @@
+{
+  "name": "hello_logger",
+  "version": "0.1.0",
+  "compute_unit_limit": 200000,
+  "required_syscalls": ["log"],
+  "upgrade_authority": "",
+  "description": "Minimal SVM assembly contract that writes one log line."
+}
+

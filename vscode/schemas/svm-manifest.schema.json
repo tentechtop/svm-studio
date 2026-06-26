@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SVM Contract Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "version", "compute_unit_limit", "required_syscalls"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compute_unit_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1400000,
+      "default": 200000
+    },
+    "required_syscalls": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "log",
+          "sha256",
+          "set_return_data",
+          "get_return_data",
+          "get_clock",
+          "get_rent",
+          "create_program_address",
+          "invoke",
+          "invoke_signed",
+          "verify_schnorr",
+          "get_account_data",
+          "set_account_data",
+          "privacy_execute",
+          "stake_pool_execute",
+          "asset_execute"
+        ]
+      }
+    },
+    "upgrade_authority": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}
+

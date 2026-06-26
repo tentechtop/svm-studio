@@ -1,0 +1,13 @@
+{
+  "scopeName": "source.soldy",
+  "patterns": [
+    { "name": "comment.line.double-slash.soldy", "match": "//.*$" },
+    { "name": "comment.block.soldy", "begin": "/\\*", "end": "\\*/" },
+    { "name": "string.quoted.double.soldy", "begin": "\"", "end": "\"", "patterns": [{ "name": "constant.character.escape.soldy", "match": "\\\\." }] },
+    { "name": "keyword.control.soldy", "match": "\\b(contract|constructor|function|returns|if|else|for|while|return|event|emit|let|const|public|private|view|payable|is)\\b" },
+    { "name": "storage.type.soldy", "match": "\\b(uint64|uint32|uint16|uint8|bool|string|address|bytes|FungibleToken|NFT)\\b" },
+    { "name": "support.function.soldy", "match": "\\b(mint|transfer|burn|approve|transferFrom|require|log)\\b" },
+    { "name": "constant.numeric.soldy", "match": "\\b(?:0x[0-9A-Fa-f]+|[0-9]+)\\b" }
+  ]
+}
+
